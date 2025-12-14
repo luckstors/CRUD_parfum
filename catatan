@@ -1,0 +1,55 @@
+cara Setupnya:
+
+Backend
+
+1. npm init -y                                      : Framework web server
+
+install depedensi yg dibutuhin
+
+2. npm install express express-fileupload mysql2 sequelize cors        : 
+
+3. npm i -g nodemon                     : 
+
+
+                __Backend__
+
+CRUD_parfum/
+├── backend/
+│   ├── config/
+│   ├── controllers/       # Logic handler
+│   ├── models/            # Sequelize models
+│   └── public/images      # File upload storage
+│   ├── routes/            # API routes
+└── index.js
+├── package.json
+
+menambahkan module pada pakage json
+
+
+
+
+                __Frontend__
+
+CRUD_parfum/
+├── frontend/
+│   ├── config/
+│   ├── controllers/       # Logic handler
+│   ├── models/            # Sequelize models
+│   └── public/images      # File upload storage
+│   ├── routes/            # API routes
+└── index.js
+├── package.json
+
+
+1. npx create-react-app
+2. npm install react-router-dom axios bulma
+Penjelasan depedensi:
+                      a. react router dom      : 
+                      b. axios                 : 
+                      c. bulma                 : Framework css
+
+3. npm start untuk run
+
+
+hal penting buat import bulma css
+didalam file index.js kita import bulma css
